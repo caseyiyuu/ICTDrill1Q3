@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Basic Calculator</title>
+  <style>
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: sans-serif;
+        background-color: #ccdfeb;
+
+        position: absolute;
+        top: 39%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    .output{
+        text-align: center;
+        border: 2px solid #323f58;
+        padding: 20px;
+        background-color: #a8cae6;
+    }
+    </style>
+</head>
+<body>
+    <div class="output" id="result">
+
+    </div>
+  <script>
+    // Number, variables
+        let a = 10;
+        let b = 20;
+
+    // Calculator
+        let add = a + b;
+        let subtract = a - b;
+        let product = a * b;
+        let division = a / b;
+
+        document.getElementById("result").innerHTML =
+        "<h2>Basic Calculator</h2>" +
+        "<p>Value 1: " + a + "</p>" +
+        "<p>Value 2: " + b + "</p>" +
+        "<p>Addition</p>" +
+        + a + " + " + b + " = " + add +
+        "<p>Subtraction</p>" +
+        + a + " - " + b + " = " + subtract +
+        "<p>Multiplication</p>" +
+        + a + " * " + b + " = " + product +
+        "<p>Division</p>" +
+        + a + " / " + b + " = " + division +"</p>";
+  </script>  
+</body>
+</html>
